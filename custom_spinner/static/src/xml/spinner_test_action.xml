@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!--
+        This file is technically not needed if the client action's template
+        is defined inline within the JS file using owl.tags.xml.
+        However, if we were to have a more complex template or wanted to separate it,
+        it would go here. For the current `SpinnerTestClientAction`, the template is inline.
+        Including this file in `web.assets_qweb` in the manifest ensures that if we later
+        decide to move the template here (e.g., <t t-name="custom_spinner.SpinnerTestClientAction" owl="1">...</t>),
+        it will be loaded.
+
+        For now, this file can remain empty or contain a comment like this.
+        The SpinnerTestClientAction component uses an inline template:
+        static template = xml`...`;
+    -->
+</templates>

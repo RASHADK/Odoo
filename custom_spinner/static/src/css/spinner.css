@@ -1,0 +1,29 @@
+.o_spinner_container {
+    /* If the spinner is used inline, you might want to set a specific size */
+    /* For example:
+    width: 50px;
+    height: 50px;
+    */
+}
+
+.o_spinner_overlay {
+    /* Ensure it covers the whole screen and is above most elements */
+    top: 0;
+    left: 0;
+    width: 100vw; /* Changed from vh-100 to width: 100vw */
+    height: 100vh; /* Changed from vw-100 to height: 100vh */
+    background-color: rgba(0, 0, 0, 0.3); /* Semi-transparent background */
+    z-index: 1050; /* High z-index to be on top. Bootstrap modals are 1050. */
+    position: fixed; /* Use fixed to cover the viewport */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* You can add more specific styling for your spinner icon if needed */
+.o_spinner_overlay .fa-spinner {
+    /* Example:
+    font-size: 3rem;
+    color: white;
+    */
+}

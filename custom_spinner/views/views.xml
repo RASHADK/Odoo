@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Action to open the test view -->
+    <record id="action_custom_spinner_test" model="ir.actions.client">
+        <field name="name">Spinner Test</field>
+        <field name="tag">custom_spinner.SpinnerTestClientAction</field>
+    </record>
+
+    <!-- Menu item to access the test view -->
+    <menuitem id="menu_custom_spinner_root"
+              name="Spinner Test Menu"
+              sequence="10"/>
+
+    <menuitem id="menu_custom_spinner_test"
+              name="Test Spinner Action"
+              parent="menu_custom_spinner_root"
+              action="action_custom_spinner_test"
+              sequence="10"/>
+
+</odoo>

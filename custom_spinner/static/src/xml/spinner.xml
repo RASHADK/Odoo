@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="custom_spinner.Spinner" owl="1">
+        <div class="o_spinner_container d-flex justify-content-center align-items-center">
+            <i t-att-class="spinnerClass" role="status" aria-label="Loading..."/>
+        </div>
+    </t>
+
+    <t t-name="custom_spinner.OverlaySpinner" owl="1">
+        <div class="o_spinner_overlay d-flex justify-content-center align-items-center position-fixed vh-100 vw-100"
+             style="top: 0; left: 0; background-color: rgba(0, 0, 0, 0.3); z-index: 1050;">
+            <Spinner size="'fa-3x'" color="'text-light'"/>
+        </div>
+    </t>
+</templates>
